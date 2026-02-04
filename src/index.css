@@ -1,0 +1,13 @@
+html,body,#root{height:100%;margin:0;font-family:Inter,Segoe UI,Arial}
+.app{display:flex;flex-direction:column;height:100vh}
+.topbar{padding:8px;background:#0f1720;color:#fff;display:flex;align-items:center;gap:16px}
+.topbar input{padding:6px;width:360px}
+.main{flex:1;display:flex}
+.viewer-wrap{display:flex;flex:1;position:relative}
+.viewer-canvas{flex:1}
+.props-panel{width:480px;background:#0b1220;color:#fff;padding:12px;box-sizing:border-box;overflow:auto}
+.props-panel .props{word-break:break-word;white-space:pre-wrap}
+.props-panel h3{margin:0 0 8px 0}
+.props div{margin-bottom:6px}
+.empty{opacity:0.8}
+.hint{opacity:0.8;font-size:13px}
